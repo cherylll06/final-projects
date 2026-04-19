@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Top up Pulsa</title>
+</head>
+<body>
+    <style>
+        .harga-container{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-top: 10px;
+            width: 50%;
+        }
+        .harga-item{
+            padding: 20px 15px;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+            background-color: navy;
+            font-weight: bold;
+            color: white;
+            min-width: 100px;
+            text-align: center;
+            cursor: pointer;
+        }
+        .harga-item:hover{
+            background-color: #333;
+            color: white;
+        }
+    </style>
+
+   <div class="utama">
+     <div class="navbar-atas">
+        <div class="bks-nav">
+            <div class="top">
+                <h1>Top up Pulsa by ceillllll</h1>
+            </div>
+        </div>
+        <div class="sign">
+            <p>sign out</p>
+        </div>
+    </div>
+    
+    <div class="isi">
+        <div class="navbar-samping">
+
+        </div>
+        <div class="nomor">
+             <div class="bks">
+                <div class="bks-nomor">
+            <label for="">Masukkan nomor HP tujuan : </label><br>
+            <div class="bks-input">
+                 <input type="number" id="phone" placeholder="  masukkan no hp misal :0866534">
+                 <div class="bayar">
+                    <p>Bayar</p>
+                 </div>
+             </div>
+             <div id="operatorInfo"></div>
+            </div>
+             </div>
+            <div class="harga">
+            <div class="bks-harga">
+                <div class="bks-bks-harga">
+                    <div id="hargaList"></div> 
+                </div>
+            
+            </div>
+            
+        </div>
+        </div>
+        
+    </div>
+   </div>
+
+                        
+   
+   
+
+
+
+            
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <script>
+        const operatorData = [
+            {
+                name: 'Telkomsel',
+                preFixes: ['0852','0812','0813','0823','0822'],
+                harga: [5000, 10000, 15000, 25000, 50000, 100000]
+            },
+            {
+                name: 'Indosat',
+                preFixes: ['0856','0855','0816','0815',],
+                harga: [5000, 10000, 15000, 25000, 50000, 100000]
+            },
+            {
+                name: 'Tri',
+                preFixes: ['0896','0895','0897','0828',],
+                harga: [5000, 10000, 15000, 25000, 50000, 100000]
+            },
+            {
+                name: 'Axis',
+                preFixes: ['0838','0831',],
+                harga: [5000, 10000, 15000, 25000, 50000, 100000]
+            },
+            {
+                name: 'Smartfren',
+                preFixes: ['0882','0881','0888','0889',],
+                harga: [5000, 10000, 15000, 25000, 50000, 100000]
+            },
+            {
+                name: 'XL',
+                preFixes: ['0887','0878','0877','0819', '0817',],
+                harga: [5000, 10000, 15000, 25000, 50000, 100000]
+            },
+        ];
+
+
+        const phoneInput = document.getElementById('phone');
+        const operatorInfo = document.getElementById('operatorInfo');
+        const hargaList = document.getElementById('hargaList');
+
+        phoneInput.addEventListener('input', function(){
+            const nomor = phoneInput.value.trim();
+            const prefix = nomor.slice(0, 4);
+
+            let operator = null;
+
+            for (let i = 0; i < operatorData.length; i++){
+                if(operatorData[i].preFixes.includes(prefix)){
+                    operator = operatorData[i];
+                    break;
+                }
+            }
+
+            if(operator){
+                operatorInfo.innerHTML = 'Operator Terdeteksi : ' + operator.name;
+                hargaList.innerHTML = "<div class='harga-container'>"+
+                operator.harga.map(h => `<div class='harga-item'>Rp ${h.toLocaleString('id-ID')}</div>`).join('')+"</div>";
+            }else{
+                operatorInfo.innerText = "Operator Tidak dikenali.";
+                hargaList.innerHTML = "";
+            }
+        })
+    </script>
+</body>
+</html>

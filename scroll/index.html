@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Scroll Animasi</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Scroll untuk melihat Animasi</h1>
+    <div class="box"><h2>Jangan Cepat Menyerah</h2></div>
+    <div class="box"><h2>Yosua 24:14 Oleh sebab itu, takutlah akan Tuhan dan beribadahlah kepada-Nya dengan tulus ikhlas dan setia</h2></div>
+    <div class="box"><h2>God will wait you</h2></div>
+    <div class="box"><h2>There is something wait you</h2></div>
+    <div class="box"><h2>That will be worth it</h2></div>
+    <div class="box"><h2>Yohanes 14:8 Kata Yesus kepadanya : "Akulah Jalan dan Kebenaran dalam hidup, tidak ada seorang pun yang datang kepada Bapa kalau tidak melalui Aku</h2></div>
+    <div class="box"><h2>God's plans is the best</h2></div>
+    <div class="box"><h2>Amsal 3:1 Hei anakku, janganlah engkau melupakan ajaranku, dan biarlah hatimu memelihara perintahku</h2></div>
+    <div class="box"><h2>Sesuatu yang baik menunggu mu di depan</h2></div>
+    <div class="box"><h2>Kebaikan yang kau lakukan akan kembali ke dirimu sendiri</h2></div>
+    <div class="box"><h2>Amsal 23:18 Karena masa depan sungguh ada dan harapanmu tidak akan hilang</h2></div>
+    <div class="box"><h2>Do it yourself</h2></div>
+    <div class="box"><h2>Amsal 1:7 Takut akan Tuhan adalah permulaan pengetahuan tetapi orang bodoh menghina hikmat dan didikan</h2></div>
+    <div class="box"><h2>Amsal 7:1 Hei anakku, berpeganglah pada perkataanku, dan simpanlah perintahku dalam hatimu</h2></div>
+    <div class="box"><h2>Matius 21:22 Apa saja yang kamu minta dalam doa dengan penuh kepercayaan kamu akan menerimanya</h2></div>
+
+
+
+
+    <script>
+        const boxes = document.querySelectorAll('.box');
+
+        window.addEventListener('scroll', checkBoxes)
+
+        checkBoxes()
+
+        function checkBoxes(){ 
+           const triggerButton = window.innerHeight / 5 * 4
+
+           boxes.forEach(box => {
+            const boxTop = box.getBoundingClientRect().top
+
+            if(boxTop < triggerButton){
+                box.classList.add('show')
+            }else{
+                box.calsslist.remove('show')
+            }
+           })
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,52 @@
+*{
+  padding: 0;
+  margin: 0;
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;  
+}
+.utama{
+    width: 100%;
+    height: 100vh;
+    background-color:midnightblue;
+     display: flex;
+    justify-content: center;
+}
+.bks-utama{
+    width: 60%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+}
+.bulat{
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.bks-bulat{
+     width: 75%;
+     height: 83vh;
+     border-radius: 50%;
+     background-color: white;
+}
+.bks-bulat h2{
+    display: flex;
+    justify-content: center;
+    margin-bottom: 40px;
+    margin-top: 30px;
+}
+.bks-bulat input{
+    width: 50%;
+    margin-left: 115px;
+}
+.bks-bulat p{
+    margin-left: 120px;
+}
+.bks-bulat button{
+    width: 10%;
+    height: 3vh;
+    background-color: midnightblue;
+    color: white;
+    border-radius: 5px;
+    border: none;
+}

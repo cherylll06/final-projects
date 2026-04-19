@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>19 Agustus</title>
+</head>
+<body>
+    <div class="utama">
+        <div class="bks-utama">
+            <div class="bulat">
+                <div class="bks-bulat">
+                    <h2>Ayo tebak angka !</h2>
+                    <input type="number" id="angka" placeholder="     ayo masukkan angka tebakkan-mu disini!">
+                    <button onclick="tebak()" id="tebak">tebak</button><br><br>
+                    <p>hasil :
+                    <span id="hasil"></span></p>
+                </div>
+                    
+            </div>
+        </div>
+    </div>
+    <script>
+        let komputer = Math.floor(Math.random()*10)+1;
+        function tebak(){
+            let angka = parseFloat(document.getElementById("angka").value);
+            if(komputer === angka){
+            document.getElementById("hasil").innerHTML = `kamu berhasil menebak angkanya : `+komputer
+            document.getElementById("tebak").disabled = true;
+        }else if(komputer < angka){
+             document.getElementById('hasil').innerHTML = `angka yang ditebak terlalu besar`
+            
+        }else{
+             document.getElementById('hasil').innerHTML = `angka yang ditebak terlalu kecil`
+             
+        }
+        }
+        
+    </script>
+</body>
+</html>

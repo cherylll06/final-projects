@@ -1,0 +1,168 @@
+*{
+    padding: 0;
+    margin: 0;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+.navbar{
+    width: 100%;
+    height: 10vh;
+    background-color: navy;
+    color: rgb(255, 213, 0);
+    display: flex;
+    justify-content: center;
+    align-items: center; 
+}
+.utama{
+    width: 100%;
+    height: 87.5vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.bks-box{
+    width: 50%;
+    height: 87.5vh;
+    overflow-y: scroll;
+}
+.bks-bks-box{
+    width: 100%;
+    height: 23vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.box{
+    width: 90%;
+    height: 20vh;
+    border-radius: 10px;
+    background-color: navy;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 2px 2px 4px 3px rgb(134, 134, 134);
+}
+.bungkus-box{
+    width: 95%;
+    height: 17vh;
+    color: rgb(255, 213, 0);
+    font-size: 17px;
+    
+}
+.box1{
+    width: 90%;
+    height: 20vh;
+    background-color: rgb(255, 213, 0);
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 2px 2px 4px 3px rgb(134, 134, 134);
+}
+.bungkus-box1{
+    width: 95%;
+    height: 17vh;
+    color: navy;
+    font-size: 17px;
+}
+.hasil{
+    width: 50%;
+    height: 87vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.bks-hasil{
+    width: 100%;
+    height: 55vh;
+}
+.tulis{
+    width: 100%;
+    height: 5vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 20px;
+    color: rgb(255, 213, 0);
+}
+.kotak{
+    width: 100%;
+    height: 40vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.bks-kotak{
+    width: 40%;
+    height: 35vh;
+    background-color: navy;
+    border-radius: 10px;
+    box-shadow: 2px 2px 4px 3px rgb(134, 134, 134);
+    color: rgb(255, 213, 0);
+    font-size: 90px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.bks-box::-webkit-scrollbar{
+    display: none;
+}
+.jawab{
+    width: 100%;
+    height: 10vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.jawab button{
+    background-color: navy;
+    color: rgb(255, 213, 0);
+    padding: 10px;
+    width: 30%;
+    border-radius: 10px;
+    border: none;
+    font-size: 15px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+@media(max-width:667px){
+    .utama{
+        flex-wrap: wrap;
+        height: 100vh;
+    }
+    .bks-box{
+        width: 100%;
+        height: 70vh;
+    }
+    .bungkus-box{
+        font-size: 14px;
+    }
+    .bungkus-box1{
+        font-size: 14px;
+    }
+    .hasil{
+        width: 100%;
+        margin-top: -100px;
+    }
+    .bks-hasil{
+        width: 100%;
+    }
+    .bks-kotak{
+        width: 65%;
+    }
+    .tulis{
+        height: 8vh;
+    }
+    .bks-kotak span{
+        color: rgb(255, 213, 0);
+    }
+}

@@ -1,0 +1,132 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+.utama{
+    width: 100%;
+    height: 100vh;
+    background-color: rgb(220, 220, 220);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.bks-utama{
+    width: 60%;
+    height: 90vh;
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: scroll;
+}
+::-webkit-scrollbar{
+    display: none;
+}
+.bks-bks-utama{
+    width: 90%;
+    height: 80vh;
+}
+.isi{
+    width: 100%;
+    height: 46vh;
+}
+.bks-isi{
+    width: 100%;
+    height: 50vh;
+    border: 2px solid green;
+}
+.atas{
+    width: 100%;
+    height: 32vh;
+    display: flex;
+    justify-content: start;
+    align-items: start;
+    gap: 5px;
+}
+.kiri{
+    width: 20%;
+    height: 30vh;
+}
+.gambar{
+    width: 100%;
+    height: 30vh;
+}
+.kanan{
+    width: 75%;
+    height: 32vh;
+}
+.judul{
+    width: 100%;
+    height: 5vh;
+    font-size: 19px;
+    display: flex;
+    justify-content: start;
+    align-items: center;
+}
+.jenis{
+    width: 30%;
+    height: 5vh;
+    display: flex;
+    justify-content: start;
+    gap: 3%;
+}
+.twoD{
+    width: 25%;
+    height: 4vh;
+    border: 1.5px solid rgb(193, 193, 193);
+    border-radius: 5px;
+    color: rgb(0, 128, 107);
+    font-size: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.rating{
+    width: 35%;
+    height: 4vh;
+    border: 1.5px solid rgb(193, 193, 193);
+    border-radius: 5px;
+    color: rgb(0, 128, 107);
+    font-size: 18px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.waktu{
+    width: 40%;
+    height: 4vh;
+    font-size: 13px;
+    color: rgb(173, 173, 173);
+}
+.bawah{
+    width: 100%;
+    height: 6vh;
+}
+.isoy{
+    width: 100%;
+    height: 6vh;
+    display: flex;
+    justify-content: space-between;
+}
+.tanggal{
+    width: 20%;
+    height: 3vh;
+}
+.jam{
+    width: 50%;
+    height: 4vh;
+    display: flex;
+    justify-content: start;
+    gap: 3px;
+}
+.jamnya{
+    width: 18%;
+    height: 4vh;
+    border: 1.5px solid rgb(0, 91, 171);
+    border-radius: 5px;
+    font-size: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}

@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+    <style>
+        img{
+            width: 100%;
+            height: 100%;
+        }
+    </style>
+</head>
+<body>
+    <div class="utama">
+        <div class="bks-utama">
+           <div class="isisi">
+            <div class="isi">
+             <div class="kiri">
+                <div class="gambar">
+                    <img src="gambar3.jpeg" alt="">
+                </div>
+            </div>
+            <div class="kanan">
+                <div class="waktu">
+                    <p>◷ 154 Minutes</p>
+                </div>
+                <div class="jenis">
+                    <div class="twoD">
+                        <p>2D</p>
+                    </div>
+                </div>
+                <div class="buy">
+                    <p>BUY TICKET</p>
+                </div>
+            </div>
+           </div>
+           <div class="sinopsis">
+            <p>Pencurian terbesar abad ini tinggal menghitung hari menjelang tanggal eksekusinya. Komplotan sudah lengkap dan siap menjalankan misi untuk mencuri lukisan sang maestro, Raden Saleh, yang berjudul Penangkapan Diponegoro. Pemalsuan, peretasan, pertarungan, dan manipulasi terjadi dalam pencurian berencana yang dijalankan oleh sekelompok anak muda amatiran.</p>
+           </div>
+           <div class="producer">
+            <h3>Producer : </h3>
+            <p>Cristian Imanuell</p>
+           </div>
+           <div class="director">
+            <h3>Director : </h3>
+            <p>Angga Dwimas Sasongko</p>
+           </div>
+           <div class="writer">
+            <h3>Writer : </h3>
+            <p>Angga Dwimas Sasongko, Husein M. Atmodjo </p>
+           </div>
+           <div class="cast">
+            <h3>Cast : </h3>
+            <p>Iqbaal Ramadhan, Angga Yunanda, Aghniny Haque, Rachel Amanda, Umay Shahab, dan Ari Irham.</p>
+           </div>
+           </div>
+           
+        </div>
+    </div>
+
+
+<script>
+    let selectElement = document.getElementById('film');
+        let imgElement = document.getElementById('img')
+
+        selectElement.addEventListener('change',  function(){
+            let selectValue = selectElement.value;
+            
+            if(selectValue === "buy"){
+                imgElement.src = 'gambar4.jpg'
+                harga = 40.000;
+            }
+            const format = harga.toLocaleString('id-ID');
+             document.getElementById('harga').textContent = `Rp${format}`;
+        });
+
+        function hitung(){
+            let j_ticket = parseFloat(document.getElementById('j_ticket').value);
+            let bayar = harga * j_ticket
+            const format = bayar.toLocaleString('id-ID')
+            document.getElementById('bayar').textContent = `Rp${format}`;
+        }
+</script>
+    
+</body>
+</html>

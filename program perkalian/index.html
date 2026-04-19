@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For loop</title>
+    <link rel="shortcut icon" href="png/gift-bow.png" type="image/x-icon">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+   <div class="utama">
+    <div class="bks-utama">
+        <div class="judul">
+            <div class="bks-judul">
+                <h1>Program perkalian</h1>
+            </div>
+        </div>
+        <div class="kotak">
+            
+            <div class="kiri">
+                <div class="bks-kiri">
+                     <span>Masukkan angka</span><br><br>
+                     <input type="number" id="angka"><br><br>
+                     <button onclick="hitung()">Hitung</button><br>
+                </div>
+            </div>
+            <div class="kanan">
+                <div class="bks-kanan">
+                    <p>hasil :
+                         <span id="hasil"></span></p>
+                </div>
+            </div>
+            
+    
+        </div>
+         
+   
+    </div>
+   </div>
+    <script>
+
+       function hitung (){
+        let angka = parseFloat (document.getElementById('angka').value);
+        let result = '';
+         for(let i = 1; i <= 10; i++){
+           result += `${i} x ${angka} = ${i*angka}<br>`
+        }
+        document.getElementById('hasil').innerHTML = result;
+       }
+
+
+
+        // let teman = ["azka","milano","wira","darrel"]
+        // for(let i = 0; i < teman.length; i++){
+        //     console.log (`teman ke-${i+1} ${teman[i]}`)
+        // }
+        // for(let a = 1; a <= 3; a++){
+        //     console.log ("i see myself " +(a))
+        // }
+        // console.log("in the mirror")
+    </script>
+</body>
+</html>

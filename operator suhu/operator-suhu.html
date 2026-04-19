@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Function</title>
+    <link rel="shortcut icon" href="png/gift-bow.png" type="image/x-icon">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- <h1>Function Operator</h1>
+    <p>Masukkan angka 1</p>
+    <input id="ang1" type="number">
+    <p>Masukkan angka 2</p>
+    <input id="ang2" type="number">
+    <p>Pilih operator :</p>
+    <select name="" id="awal">
+        <option value="celcius">Celcius</option>
+        <option value="reamur">Reamur</option>
+        <option value="farenheit">Farenheit</option>
+        <option value="kelvin">Kelvin</option>
+    </select>
+    <p>hasil : <span id="hasil"></span></p>
+    <button onclick="btn()">Hitung</button> -->
+
+    <!-- <script>
+
+        // function btn(){
+        //      let angka1 = parseFloat (document.getElementById("ang1").value);
+        //      let angka2 = parseFloat (document.getElementById("ang2").value);
+        //      let operator = document.getElementById("operator").value;
+             
+        //      if(operator === "tambah"){
+        //          let jumlah = angka1 + angka2
+        //          document.getElementById("hasil").innerHTML = jumlah;
+        //      }else if(operator === "kali"){
+        //         let jumlah = angka1 * angka2
+        //         document.getElementById("hasil").innerHTML = jumlah;
+        //      }else if(operator === "bagi"){
+        //         let jumlah = angka1 / angka2
+        //         document.getElementById("hasil").innerHTML = jumlah;
+        //      }else if(operator === "kurang"){
+        //         let jumlah = angka1 - angka2
+        //         document.getElementById("hasil").innerHTML = jumlah;
+        //      }
+        // }
+        
+    </script> -->
+
+    <div class="utama">
+        <div class="bks-utama">
+            <h1>Function Operator</h1>
+    <p>Masukkan suhu awal</p>
+    <input type="number" name="" id="suhu1">
+    <p>Pilih suhu awal</p>
+    <select name="" id="">
+    <option value="choose">Choose</option>
+    <option value="kelvin">Kelvin</option>
+    <option value="celcius">Celcius</option>
+    <option value="reamur">Reamur</option>
+    <option value="farenheit">Farenheit</option>
+    </select>
+    <p>Pilih suhu tujuan</p>
+    <select name="" id="">
+    <option value="choose">Choose</option>
+    <option value="kelvin">Kelvin</option>
+    <option value="celcius">Celcius</option>
+    <option value="reamur">Reamur</option>
+    <option value="farenheit">Farenheit</option>
+    </select>
+    <p>Hasil : <span id="hasil"></span></p>
+    <button onclick="hitung()">Hitung</button>
+        </div>
+    </div>
+    
+
+    <script>
+        function hitung (){
+            let masukkan = parseFloat (document.getElementById("masukkan").value);
+            let awal = document.getElementById("awal").value;
+            let akhir = document.getElementById("akhir").value;
+
+            if(dari === "celcius" && ke === "kelvin") {
+                hasil = masukkan  + 273
+                document.getElementById("hasil").innerHTML = hasil
+            }
+        }
+        
+    </script>
+</body>
+</html>

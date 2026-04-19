@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Satuan berat</title>
+</head>
+<body>
+    <div class="utama">
+        <div class="bks-utama">
+            <div class="nama">
+                <div class="bks-nama">
+                    <p>KONVERSI SATUAN BERAT BY CHERYL INDY AURELIA</p>
+                </div>
+            </div>
+            
+            <div class="bungkus">
+                <div class="kiri">
+                   <div class="bks-kiri">
+                    <div class="bks-angka">
+                         <p>Masukkan angka  </p>
+                    <input type="number" name="" id="ang1" placeholder=" Masukkan angka">
+                    </div>
+
+                    <div class="bks-awal">
+                        <p>Pilih satuan awal </p>
+                    <select name="" id="awal">
+                        <option value="choose">Choose</option>
+                        <option value="kg">Kilogram</option>
+                        <option value="hg">Hektogram</option>
+                        <option value="dag">Dekagram</option>
+                        <option value="g">Gram</option>
+                        <option value="dg">Decigram</option>
+                        <option value="cg">Centigram</option>
+                        <option value="mg">Miligram</option>
+                    </select>
+
+                    </div>
+                    <div class="bks-tujuan">
+                        <p>Pilih satuan tujuan konversi</p>
+                    <select name="" id="tujuan">
+                        <option value="choose">Choose</option>
+                        <option value="kg">Kilogram</option>
+                        <option value="hg">Hektogram</option>
+                        <option value="dag">Dekagram</option>
+                        <option value="g">Gram</option>
+                        <option value="dg">Decigram</option>
+                        <option value="cg">Centigram</option>
+                        <option value="mg">Miligram</option>
+                    </select><br>
+                    </div>
+
+                    <button onclick="hitung()">Hitung</button>
+                </div>
+                   </div>
+                <div class="kanan">
+                    <div class="bks-kanan">
+                        <p>Hasil Konversi  <br><br><br><br><br><br><br><br><span id="hasil">-</span></p>
+                    </div>
+                </div>
+            </div>
+                    
+
+                    
+                
+                    <script>
+                        function hitung(){
+                            let angka1 = parseFloat(document.getElementById("ang1").value);
+                            console.log(angka1)
+                            let awal = document.getElementById ("awal").value;
+                            let tujuan = document.getElementById("tujuan").value;
+
+
+                            if( awal === "kg"){
+                                if( tujuan === "hg"){
+                                     let jumlah = angka1 * 10;
+                                   let text = "hektogram"
+                                    document.getElementById("hasil").innerHTML = jumlah + text ;
+                                    console.log(jumlah)
+                                }
+                            }
+                            if( awal === "kg"){
+                                if( tujuan === "dag"){
+                                     let jumlah = angka1 * 100;
+                                   let text = "dekagram"
+                                    document.getElementById("hasil").innerHTML = jumlah + text ;
+                                    console.log(jumlah)
+                                }
+                            }
+                               if( awal === "kg"){
+                                if( tujuan === "g"){
+                                     let jumlah = angka1 * 1000;
+                                   let text = "gram"
+                                    document.getElementById("hasil").innerHTML = jumlah + text ;
+                                    console.log(jumlah)
+                                }
+                            }
+                            if( awal === "kg"){
+                                if( tujuan === "dg"){
+                                     let jumlah = angka1 * 10000;
+                                   let text = "decigram"
+                                    document.getElementById("hasil").innerHTML = jumlah + text ;
+                                    console.log(jumlah)
+                                }
+                            }
+                            if( awal === "kg"){
+                                if( tujuan === "cg"){
+                                     let jumlah = angka1 * 100000;
+                                   let text = "centigram"
+                                    document.getElementById("hasil").innerHTML = jumlah + text ;
+                                    console.log(jumlah)
+                                }
+                            }
+                            if( awal === "kg"){
+                                if( tujuan === "mg"){
+                                     let jumlah = angka1 * 1000000;
+                                   let text = "miligram"
+                                    document.getElementById("hasil").innerHTML = jumlah + text ;
+                                    console.log(jumlah)
+                                }
+                            }
+
+                            if (awal === "hg"){
+                                if ( tujuan === "kg"){
+                                    let jumlah = angka1 / 10;
+                                    let text = "kilogram"
+                                     document.getElementById("hasil").innerHTML = jumlah + text ;
+                                    console.log(jumlah)
+                                }
+                            }
+                             if( awal === "dag"){
+                                if( tujuan === "kg"){
+                                     let jumlah = angka1 / 100;
+                                   let text = "hektogram"
+                                    document.getElementById("hasil").innerHTML = jumlah + text ;
+                                    console.log(jumlah)
+                                }
+                            }
+                             if( awal === "g"){
+                                if( tujuan === "kg"){
+                                     let jumlah = angka1 / 1000;
+                                   let text = "kilogram"
+                                    document.getElementById("hasil").innerHTML = jumlah + text ;
+                                    console.log(jumlah)
+                                }
+                            }
+                            if( awal === "dg"){
+                                if( tujuan === "kg"){
+                                     let jumlah = angka1 / 10000;
+                                   let text = "kilogram"
+                                    document.getElementById("hasil").innerHTML = jumlah + text ;
+                                    console.log(jumlah)
+                                }
+                            }
+                            if( awal === "cg"){
+                                if( tujuan === "kg"){
+                                     let jumlah = angka1 / 100000;
+                                   let text = "kilogram"
+                                    document.getElementById("hasil").innerHTML = jumlah + text ;
+                                    console.log(jumlah)
+                                }
+                            }
+                             if( awal === "mg"){
+                                if( tujuan === "kg"){
+                                     let jumlah = angka1 / 1000000;
+                                   let text = "kilogram"
+                                    document.getElementById("hasil").innerHTML = jumlah + text ;
+                                    console.log(jumlah)
+                                }
+                            }
+                            if (awal === "dag"){
+                                if ( tujuan === "hg"){
+                                    let jumlah = angka1 / 10;
+                                    let text = "hektogram"
+                                     document.getElementById("hasil").innerHTML = jumlah + text ;
+                                    console.log(jumlah)
+                                }
+                            }
+                             if (awal === "g"){
+                                if ( tujuan === "hg"){
+                                    let jumlah = angka1 / 100;
+                                    let text = "hektogram"
+                                     document.getElementById("hasil").innerHTML = jumlah + text ;
+                                    console.log(jumlah)
+                                }
+                            }
+                            if (awal === "dg"){
+                                if ( tujuan === "hg"){
+                                    let jumlah = angka1 / 1000;
+                                    let text = "hektogram"
+                                     document.getElementById("hasil").innerHTML = jumlah + text ;
+                                    console.log(jumlah)
+                                }
+                            }
+                            if (awal === "cg"){
+                                if ( tujuan === "hg"){
+                                    let jumlah = angka1 / 10000;
+                                    let text = "hektogram"
+                                     document.getElementById("hasil").innerHTML = jumlah + text ;
+                                    console.log(jumlah)
+                                }
+                            }
+                            if (awal === "mg"){
+                                if ( tujuan === "hg"){
+                                    let jumlah = angka1 / 100000;
+                                    let text = "hektogram"
+                                     document.getElementById("hasil").innerHTML = jumlah + text ;
+                                    console.log(jumlah)
+                                }
+                            }
+                            if (awal === "g"){
+                                if ( tujuan === "dag"){
+                                    let jumlah = angka1 / 10;
+                                    let text = "dekagram"
+                                     document.getElementById("hasil").innerHTML = jumlah + text ;
+                                    console.log(jumlah)
+                                }
+                            }
+                            if (awal === "dg"){
+                                if ( tujuan === "dag"){
+                                    let jumlah = angka1 / 100;
+                                    let text = "dekagram"
+                                     document.getElementById("hasil").innerHTML = jumlah + text ;
+                                    console.log(jumlah)
+                                }
+                            }
+                             if (awal === "cg"){
+                                if ( tujuan === "dag"){
+                                    let jumlah = angka1 / 1000;
+                                    let text = "dekagram"
+                                     document.getElementById("hasil").innerHTML = jumlah + text ;
+                                    console.log(jumlah)
+                                }
+                            }
+                             if (awal === "mg"){
+                                if ( tujuan === "dag"){
+                                    let jumlah = angka1 / 1000;
+                                    let text = "dekagram"
+                                     document.getElementById("hasil").innerHTML = jumlah + text ;
+                                    console.log(jumlah)
+                                }
+                            }
+                            }
+                            
+
+                        
+                    </script>
+                </div>
+        </div>
+</body>
+</html>
